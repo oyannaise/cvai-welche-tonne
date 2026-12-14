@@ -1,0 +1,12 @@
+train: data/processed/images/train
+val: data/processed/images/val
+test: data/processed/images/test
+
+names:
+  0: PET-Flasche
+  1: Aludose
+  2: Glasflasche
+  3: Karton
+  4: Restkunststoff
+  5: Papier
+  6: Kompost

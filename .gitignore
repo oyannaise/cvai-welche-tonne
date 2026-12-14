@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.claude/
+~$*
+
+*.pt
+runs/
+notebooks/runs/
+
+data/*
+!data/.gitkeep
