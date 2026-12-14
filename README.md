@@ -46,8 +46,14 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Die trainierten Gewichte sind nicht im Repository. Sie werden unter `runs/recycling/yolo11m-v18/weights/best.pt`
-erwartet oder mit `--weights` angegeben.
+Die trainierten Gewichte (40 MB) gibt es im [Release v18](https://github.com/oyannaise/cvai-welche-tonne/releases/tag/v18).
+Die Demo erwartet sie unter `runs/recycling/yolo11m-v18/weights/best.pt`, ein anderer Pfad geht mit `--weights`:
+
+```bash
+mkdir -p runs/recycling/yolo11m-v18/weights
+curl -L -o runs/recycling/yolo11m-v18/weights/best.pt \
+    https://github.com/oyannaise/cvai-welche-tonne/releases/download/v18/best.pt
+```
 
 ## Webcam-Demo
 
